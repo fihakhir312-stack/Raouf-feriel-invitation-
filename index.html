@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#26060f" />
+  <meta name="description" content="Une invitation de mariage interactive pour Raouf et Feriel." />
+  <title>Raouf & Feriel — Invitation au mariage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="experience" id="experience">
+    <section class="reveal-screen" id="revealScreen" aria-label="Ouverture de l'invitation">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <div class="glitter-field" id="glitterField" aria-hidden="true"></div>
+      <div class="fine-grain" aria-hidden="true"></div>
+      <div class="intro-content" id="introContent">
+        <p class="eyebrow">Une belle surprise vous attend · مفاجأة جميلة بانتظاركم</p>
+        <div class="monogram" aria-hidden="true"><span>R <b>♥</b> F</span></div>
+        <h1 class="intro-title">Une invitation<br><em>à faire briller</em></h1>
+        <p class="intro-title arabic-intro" lang="ar" dir="rtl">دعوة يزيّنها الحب</p>
+        <p class="instruction">Soufflez doucement vers votre téléphone<br><span>et laissez la magie révéler l'invitation</span></p>
+        <p class="instruction arabic-instruction" lang="ar" dir="rtl">انفخوا بلطف نحو الهاتف<br><span>وشاهدوا الدعوة وهي تنكشف</span></p>
+        <button class="primary-action" id="micButton" type="button"><span class="mic-icon">◉</span> Activer le microphone · تفعيل الميكروفون</button>
+        <button class="text-action" id="tapButton" type="button">Ou touchez l'écran pour révéler · أو اضغطوا للكشف</button>
+        <p class="privacy-note" id="micStatus" aria-live="polite">Le microphone détecte uniquement le son, sans enregistrement ni envoi. · يُستخدم الميكروفون لاكتشاف الصوت فقط دون تسجيل أو إرسال.</p>
+      </div>
+      <div class="bottom-mark">RAOUF <span>♥</span> FERIEL</div>
+      <button class="skip-reveal" id="skipReveal" type="button" aria-label="Passer l'animation">Passer · تخطي</button>
+    </section>
+
+    <section class="invitation-screen" id="invitationScreen" aria-hidden="true">
+      <div class="invitation-glow"></div>
+      <article class="invitation-card" id="invitationCard">
+        <div class="card-border card-border-outer"></div>
+        <div class="card-border card-border-inner"></div>
+        <div class="corner corner-tl">✧</div><div class="corner corner-tr">✧</div>
+        <div class="corner corner-bl">✧</div><div class="corner corner-br">✧</div>
+        <div class="card-content">
+          <p class="card-kicker">AVEC JOIE ET AMOUR · بكل فرح ومحبة</p>
+          <p class="card-intro">Les parents de Raouf ont la joie et le plaisir de vous faire part du mariage de leur fils, et vous prient de bien vouloir honorer de votre présence cette heureuse cérémonie.</p>
+          <p class="card-intro arabic-copy" lang="ar" dir="rtl">يسرّ والدا عبد الرؤوف أن يعلنا زفاف ابنهما، ويتشرّفان بدعوتكم لمشاركتهما فرحة هذه المناسبة السعيدة.</p>
+          <h2 class="couple-names"><span id="partnerOne">Raouf</span><i>&</i><span id="partnerTwo">Feriel</span></h2>
+          <p class="arabic-names" lang="ar" dir="rtl">عبد الرؤوف <span>♥</span> فريال</p>
+          <div class="ornament"><span></span>✧<span></span></div>
+          <p class="blessing-arabic" lang="ar" dir="rtl">اللَّهُمَّ بَارِكْ لَهُمَا، وَبَارِكْ عَلَيْهِمَا، وَاجْمَعْ بَيْنَهُمَا فِي خَيْرٍ</p>
+          <p class="blessing-french">Qu’Allah les comble de bénédictions et les réunisse dans le bien.</p>
+          <div class="event-details">
+            <div class="detail-block"><span class="detail-label">DATE · التاريخ</span><strong id="eventDate">Jeudi 24 décembre 2026</strong><small class="arabic-detail" lang="ar" dir="rtl">الخميس 24 ديسمبر 2026</small></div>
+            <div class="detail-separator"></div>
+            <div class="detail-block"><span class="detail-label">HEURE · التوقيت</span><strong id="eventTime">15h00 – 20h00</strong><small class="arabic-detail" lang="ar" dir="rtl">من 15:00 إلى 20:00</small></div>
+            <div class="detail-separator"></div>
+            <div class="detail-block venue-block"><span class="detail-label">LIEU · المكان</span><strong id="venueName">Salle de Dîner El Mouncef</strong><small id="venueAddress">N1, Gué de Constantine, Alger, Algérie</small><small class="arabic-detail" lang="ar" dir="rtl">جسر قسنطينة، الجزائر</small></div>
+          </div>
+          <p class="closing-line">Votre présence sera le plus beau des cadeaux. · حضوركم أجمل هدية.</p>
+          <div class="card-actions">
+            <a class="outline-action" id="mapLink" href="https://maps.app.goo.gl/e3GsgKrofQWpWDhR7" target="_blank" rel="noopener">ITINÉRAIRE · الاتجاهات</a>
+            <a class="solid-action" id="rsvpLink" href="#" target="_blank" rel="noopener">CONFIRMER · تأكيد الحضور</a>
+          </div>
+          <p class="card-signoff">AVEC TOUT NOTRE AMOUR <span>♥</span> بكل الحب</p>
+        </div>
+      </article>
+      <p class="after-note">Un instant précieux · لحظة لا تُنسى</p>
+      <button class="replay-button" id="replayButton" type="button">↻ Revoir l'animation · إعادة المشاهدة</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
