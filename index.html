@@ -154,6 +154,25 @@ button { font: inherit; }
 @media (max-width:390px) { .opening-frame { min-height: min(82svh,850px); padding: 33px 13px 34px; }.swipe-caption { letter-spacing: .13em; }.tap-button { min-height: 51px; } }
 @media (prefers-reduced-motion: reduce) { .touch-glow { display:none; } }
 
+/* Arabic basmala at the very beginning of the invitation */
+.bismillah {
+  margin: 0 auto 27px;
+  color: #b58b51;
+  font: 700 clamp(23px, 6vw, 29px)/1.65 'Amiri', serif;
+  text-align: center;
+  text-shadow: 0 1px 0 rgba(255,255,255,.55), 0 0 16px rgba(181,139,81,.16);
+  letter-spacing: 0;
+}
+.bismillah::after {
+  content: '✧';
+  display: block;
+  width: 100%;
+  margin: 3px auto 0;
+  color: #c69c66;
+  font: 14px 'Cormorant Garamond', serif;
+}
+@media (max-width: 390px) { .bismillah { margin-bottom: 20px; font-size: 24px; } }
+
   </style>
 </head>
 <body>
@@ -203,6 +222,7 @@ button { font: inherit; }
       <section class="hero-section reveal-on-scroll">
         <div class="hero-frame">
           <div class="hero-corner hero-corner-tl">❦</div><div class="hero-corner hero-corner-tr">❦</div>
+          <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
           <div class="hero-corner hero-corner-bl">❦</div><div class="hero-corner hero-corner-br">❦</div>
           <p class="hero-kicker">AVEC JOIE &amp; ÉMOTION <span>·</span> بكل فرح ومحبة</p>
           <div class="hero-emblem"><span>R</span><i>♥</i><span>F</span></div>
